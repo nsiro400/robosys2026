@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Taro Suzuki
+# SPDX-FileCopyrightText: 2026 Shiro Nagashima
 # SPDX-License-Identifier: BSD-3-Clause
 
 ng () {
